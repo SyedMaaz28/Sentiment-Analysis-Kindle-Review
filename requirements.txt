@@ -1,0 +1,6 @@
+pandas
+numpy
+nltk
+ipykernel
+scikit-learn
+beautifulsoup4
